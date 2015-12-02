@@ -14,12 +14,11 @@
 	
     End Sub
 
-    Sub Success
-	
-	
+    Sub Success(response as Object)
+        'This function will be called on success	
     End Sub
 
-    Sub Error
-	
+    Sub Error(response as XHttpResponse)
+	 'This function will be called on error	
     End Sub
 
