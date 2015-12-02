@@ -1,6 +1,6 @@
     Sub Example
 	
-    Dim client As XHttpClient
+        Dim client As XHttpClient
 	client.Initialize("http://example.com/api/")
 	
 	Dim request As XHttpRequest
